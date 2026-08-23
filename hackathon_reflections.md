@@ -1,0 +1,7 @@
+# Hackathon #2 Reflection
+
+We divided work by system layer rather than by analytical function. Data Science owned both the "forecasting" piece (regional demand) and the "optimization" piece — calibrating our risk classifier around a 0.75 automation threshold rather than solving a resource-allocation problem directly. Backend and Data Engineering built the pipeline connecting that model to live data and automated action. Presentation fell to our Project Manager, who owned the impact memo, user testing, and final deck, while everyone else fed her verified numbers rather than estimates.
+
+The biggest analytical hurdle was a contract gap: our API expected two features — travel distance and assignment completion — that our synthetic data generator didn't actually produce. We caught it before training locked in, but it forced an unplanned same-day fix to the schema and generator instead of a clean handoff from data to modeling.
+
+We kept the recommendation actionable by refusing to stop at a score. Every high-risk beneficiary surfaced a plain-language driver ("Low Attendance"), a recommended action, and an automatic SMS to the responsible field worker — so the output was a next step, not just a number on a dashboard.
